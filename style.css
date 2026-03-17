@@ -1,50 +1,134 @@
-body{
-text-align:center;
-font-family:Arial;
+.block {
+  background: lightblue;
+  padding: 10px;
+  margin: 10px;
+}
+.inline {
+  color: red;
+  font-weight: bold;
+}
+.flex {
+  display: flex;
+  gap: 10px;
+}
+.flex div {
+  background: lightgreen;
+  padding: 20px;
+}
+.float-box {
+  width: 120px;
+  height: 120px;
+  background: orange;
+  float: left;
+  margin: 10px;
 }
 
-table{
-border-collapse:collapse;
-margin:auto;
+.clear-text {
+  clear: both;
+  background-color: lightgray;
+  margin-top: 10px;
+}
+.container {
+  width: 300px;
+  height: 100px;
+  border: 2px;
+  overflow: auto;
+}
+.relative {
+  position: relative;
+  left: 20px;
+  padding: 10px;
+  background: lightpink;
+}
+.absolute {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  padding: 10px;
+  background: yellow;
+}
+.fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  color: white;
+  padding: 10px;
+  background: red;
+}
+.sticky {
+  position: sticky;
+  top: 0;
+  background: lightgreen;
+  padding: 10px;
+}
+.big {
+  height: 200px;
 }
 
-td{
-width:80px;
-height:80px;
-border:6px solid black;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body {
+  text-align: center;
+  font-family: Arial;
 }
 
-.white{
-background:white;
+table {
+  border-collapse: collapse;
+  margin: auto;
 }
 
-.red{
-background:red;
+td {
+  width: 80px;
+  height: 80px;
+  border: 6px solid black;
 }
 
-.blue{
-background:blue;
+.white {
+  background: white;
 }
 
-.yellow{
-background:yellow;
+.red {
+  background: red;
 }
 
-.black{
-background:black;
+.blue {
+  background: blue;
 }
 
-.gallery-link{
-margin-top:30px;
-font-size:20px;
-}
-img{
-width:400px;
-display:block;
-margin:20px auto;
+.yellow {
+  background: yellow;
 }
 
-.back{
-margin-top:30px;
-font-size:20px;
+.black {
+  background: black;
 }
+
+.gallery-link {
+  margin-top: 30px;
+  font-size: 20px;
+}
+img {
+  width: 400px;
+  display: block;
+  margin: 20px auto;
+}
+
+.back {
+  margin-top: 30px;
+  font-size: 20px;
+}
+*/

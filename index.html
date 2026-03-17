@@ -1,57 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-<meta charset="UTF-8">
-<title>Картина Мондріана</title>
-<link rel="stylesheet" href="style.css">
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Верстка</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
 <body>
+  <h1>Верстка</h1>
+  <h2>Блокові та інлайнові елементи</h2>
 
-<h1>Картина Мондріана</h1>
+  <div class="block">Це блоковий елемент DIV</div>
+  
+  <p>
+    Це текст з: <span class="inline">інлайновим елементом SPAN</span> всередині абзацу.
+  </p>
 
-<table class="table">
+  <h2>Властивість Display</h2>
 
-<tr>
-<td class="white"></td>
-<td class="white" colspan="2"></td>
-<td class="yellow" colspan="2"></td>
-<td class="white"></td>
-</tr>
+  <div class="flex">
+    <div>div 1</div>
+    <div>div 2</div>
+    <div>div 3</div>
+  </div>
 
-<tr>
-<td class="white" rowspan="2"></td>
-<td class="red" colspan="3" rowspan="2"></td>
-<td class="yellow"></td>
-<td class="white"></td>
-</tr>
+<h2>Float та Clear</h2>
+  <div class="float-box"></div>
+   <div class="float-box"></div>
+     <div class="float-box"></div>
 
-<tr>
-<td class="white"></td>
-<td class="white"></td>
-</tr>
+     <p class="clear-text">Цей текст не обтікає попередні елементи завдяки властивості clear.
+     </p>
+     <h2> Overflow</h2>
 
-<tr>
-<td class="white"></td>
-<td class="black" colspan="2"></td>
-<td class="white"></td>
-<td class="white"></td>
-<td class="white"></td>
-</tr>
-
-<tr>
-<td class="yellow"></td>
-<td class="white"></td>
-<td class="white"></td>
-<td class="blue" colspan="2"></td>
-<td class="red"></td>
-</tr>
-
-</table>
-
-<div class="gallery-link">
-<a href="pages/gallery.html">Перевірки</a>
+     <div class="container">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+       Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 </div>
 
+<h2>Позиціонування</h2>
+
+<div class="sticky">Sticky елемент</div>
+
+<div class="relative">Relative елемент</div>
+
+<div class="absolute">Absolute елемент</div>
+
+<div class="big"></div>
+
+<div class="fixed">Fixed елемент</div>
+
+<h2>Пояснення Normalize / Reset</h2>
+
+<p>Normalize.css робить стандартні стилі браузера однаковими у різних браузерах.
+Він не видаляє стилі, а лише виправляє їх.
+Reset.css повністю скидає стандартні стилі браузера
+(відступи, заголовки, розміри). Після цього всі стилі
+потрібно задавати вручну.</p>
 </body>
 </html>
+
+
+
+
+
+
+
+ <!-- Это комментарий 
+  <body>
+    <h1>Картина Мондріана</h1>
+
+    <table class="table">
+      <tr>
+        <td class="white"></td>
+        <td class="white" colspan="2"></td>
+        <td class="yellow" colspan="2"></td>
+        <td class="white"></td>
+      </tr>
+
+      <tr>
+        <td class="white" rowspan="2"></td>
+        <td class="red" colspan="3" rowspan="2"></td>
+        <td class="yellow"></td>
+        <td class="white"></td>
+      </tr>
+
+      <tr>
+        <td class="white"></td>
+        <td class="white"></td>
+      </tr>
+
+      <tr>
+        <td class="white"></td>
+        <td class="black" colspan="2"></td>
+        <td class="white"></td>
+        <td class="white"></td>
+        <td class="white"></td>
+      </tr>
+
+      <tr>
+        <td class="yellow"></td>
+        <td class="white"></td>
+        <td class="white"></td>
+        <td class="blue" colspan="2"></td>
+        <td class="red"></td>
+      </tr>
+    </table>
+  
+
+    <div class="gallery-link">
+      <a href="pages/gallery.html">Перевірки</a>
+    </div>
+  </body>
+</html>
+-->
